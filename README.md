@@ -44,7 +44,7 @@
 ##  🤝🏻 &nbsp;Conecta conmigo
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/adri%C3%A1n-l%C3%B3pez-02b91027b/" target="_blank">LinkedIn</a> |
-  <a href="mailto:ralo2608@outlook.com" target="_blank">ralo2608@outlook.com</a>
+  <a href="https://www.linkedin.com/in/adri%C3%A1n-l%C3%B3pez-02b91027b/" target="new_blank">LinkedIn</a> |
+  <a href="mailto:ralo2608@outlook.com" target="new_blank">ralo2608@outlook.com</a>
 </p>
 
